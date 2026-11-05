@@ -37,8 +37,8 @@ hl.config({
     --############
     -- https://wiki.hyprland.org/Configuring/Variables/#input
     input = {
-        kb_layout = "us,fi",
-        kb_variant = "",
+        kb_layout = "us,fi,ru",
+        kb_variant = ",,phonetic",
         kb_model = "",
         -- kb_options = ctrl:nocaps # Done on system level
         kb_rules = "",

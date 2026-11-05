@@ -34,6 +34,7 @@ hl.bind(G.mainMod .. " + F8", hl.dsp.exec_cmd("~/.config/hypr/gamemode.sh"))
 hl.bind("Print", hl.dsp.exec_cmd("wl-kbptr -o modes=floating,click -o mode_floating.source=detect"))
 
 -- Keyboard switching
+hl.bind("CTRL + SHIFT + 7", hl.dsp.exec_cmd("hyprctl switchxkblayout keyd-virtual-keyboard 2")) -- TODO: Russian phonetic
 hl.bind("CTRL + SHIFT + 8", hl.dsp.exec_cmd("hyprctl switchxkblayout keyd-virtual-keyboard 1"))
 hl.bind("CTRL + SHIFT + 9", hl.dsp.exec_cmd("hyprctl switchxkblayout keyd-virtual-keyboard 0"))
 
