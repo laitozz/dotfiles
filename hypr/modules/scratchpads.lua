@@ -12,6 +12,7 @@ local scratchpads  = {
 	["kdeconnect"] = { key = "K", exec = "kdeconnect-app" },
 	["bluetui"]    = { key = "B", exec = "kitty bluetui" },
 	["btop"]       = { key = "O", exec = "kitty btop" },
+	["qalc"]       = { key = "C", exec = "kitty qalc" },
 	["hyprland"]   = { key = "H", exec = "kitty nvim ~/dotfiles/hypr/" },
 	["beeper"]	   = { key = "Y", exec = "beeper" },
 	["thunderbird"]= { key = "E", exec = "thunderbird" },
