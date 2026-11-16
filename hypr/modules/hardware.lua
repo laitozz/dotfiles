@@ -16,6 +16,14 @@ hl.monitor({
 	scale = scale,
 })
 
+hl.monitor({
+	output = "",
+	mode = "1920x1080",
+	position = "auto",
+	scale = 1,
+	mirror = "DP-1"
+})
+
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Devices/
 hl.device({
     name = "epic-mouse-v1",
