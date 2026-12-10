@@ -6,12 +6,12 @@
 
 local scale = 1.0
 if G.hostname == "fenix" then
-	scale = 1.2
+	scale = 1.8
 end
 
 hl.monitor({
 	output = "",
-	mode = "1920x1080",
+	mode = "highres",
 	position = "0x0",
 	scale = scale,
 })
