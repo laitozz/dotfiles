@@ -4,8 +4,8 @@
 
 G.colors = {}
 
-local mg = require("hyprland-colors")
+local mg = require("matugen_gen_colors")
 
-for name, color in pairs(require("hyprland-colors")) do
+for name, color in pairs(mg) do
 	G.colors[name] = color
 end

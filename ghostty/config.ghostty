@@ -1,5 +1,5 @@
 font-size = 14.0
-# theme = "Matugen"
+# theme = "matugen_gen_colors"
 confirm-close-surface = false
 config-file = ?auto/theme.ghostty
 shell-integration-features = true

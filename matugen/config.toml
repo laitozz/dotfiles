@@ -8,18 +8,18 @@ command = "awww img --transition-type center {{ image }}"
 
 [templates.hyprland]
 input_path = 'templates/hyprland-colors.lua'
-output_path = '~/.config/hypr/hyprland-colors.lua'
+output_path = '~/.config/hypr/matugen_gen_colors.lua'
 
 [templates.kitty]
 input_path = 'templates/kitty-colors.conf'
-output_path = '~/.config/kitty/kitty-colors.conf'
+output_path = '~/.config/kitty/matugen_gen_colors.conf'
 
 [templates.tmux]
 input_path = 'templates/tmux-colors.conf'
-output_path = '~/.config/tmux/tmux-colors.conf'
-post_hook = 'tmux source-file ~/.config/tmux/generated.conf' 
+output_path = '~/.config/tmux/matugen_gen_colors.conf'
+post_hook = 'tmux source-file ~/.config/tmux/matugen_gen_colors.conf' 
 
 [templates.ghostty]
 input_path = 'templates/ghostty'
-output_path = '~/.config/ghostty/themes/Matugen'
+output_path = '~/.config/ghostty/themes/matugen_gen_colors'
 post_hook = 'pkill -SIGUSR2 ghostty'
