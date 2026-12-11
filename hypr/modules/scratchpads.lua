@@ -6,7 +6,6 @@ local scratchpadSize = "size (monitor_w*0.8) (monitor_h*0.8)"
 
 -- scratchpad definitions
 local scratchpads  = {
-	["terminal"]   = { key = "Y", exec = "kitty" },
 	["nh"]         = { key = "U", exec = "kitty ~/dotfiles/utils/nh.sh" },
 	["spotify"]    = { key = "M", exec = "kitty ncspot" },
 	["impala"]     = { key = "I", exec = "kitty impala" },
@@ -14,6 +13,8 @@ local scratchpads  = {
 	["bluetui"]    = { key = "B", exec = "kitty bluetui" },
 	["btop"]       = { key = "O", exec = "kitty btop" },
 	["hyprland"]   = { key = "H", exec = "kitty nvim ~/dotfiles/hypr/" },
+	["beeper"]	   = { key = "Y", exec = "beeper" },
+	["thunderbird"]= { key = "E", exec = "thunderbird" },
 }
 
 -- Initialize scratchpads

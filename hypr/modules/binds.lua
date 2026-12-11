@@ -14,12 +14,12 @@ hl.bind(G.mainMod .. " + Space", hl.dsp.exec_cmd(G.menu))
 hl.bind(G.mainMod .. " + SHIFT + Q", hl.dsp.exec_cmd(G.term))
 hl.bind(G.mainMod .. " + SHIFT + W", hl.dsp.exec_cmd("wofi --show drun"))
 hl.bind(G.mainMod .. " + SHIFT + T", hl.dsp.exec_cmd("tofi-run"))
-hl.bind(G.mainMod .. " + SHIFT + O", hl.dsp.exec_cmd(G.terminal))
 hl.bind(G.mainMod .. " + SHIFT + F", hl.dsp.exec_cmd("firefox"))
 hl.bind(G.mainMod .. " + SHIFT + B", hl.dsp.exec_cmd("qutebrowser"))
 hl.bind(G.mainMod .. " + SHIFT + E", hl.dsp.exec_cmd(G.emacs))
 hl.bind(G.mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("grim -g \"$(slurp)\" - | wl-copy"))
 hl.bind(G.mainMod .. " + SHIFT + G", hl.dsp.exec_cmd("steam"))
+hl.bind(G.mainMod .. " + SHIFT + Return", hl.dsp.exec_cmd(G.terminal))
 hl.bind(G.mainMod .. " + Return", hl.dsp.exec_cmd("kitty"))
 
 -- Internal

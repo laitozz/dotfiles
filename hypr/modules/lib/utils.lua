@@ -29,7 +29,6 @@ end
 --- @param color string
 M.update_alpha = function (color, alpha)
 	local new = color:gsub("[%d%w][%d%w]%)$", alpha .. ")")
-	G.lib.print(new)
 	return new
 end
 
