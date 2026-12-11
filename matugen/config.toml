@@ -23,3 +23,7 @@ post_hook = 'tmux source-file ~/.config/tmux/matugen_gen_colors.conf'
 input_path = 'templates/ghostty'
 output_path = '~/.config/ghostty/themes/matugen_gen_colors'
 post_hook = 'pkill -SIGUSR2 ghostty'
+
+[templates.wlogout]
+input_path = 'templates/colors.css'
+output_path = "~/.config/wlogout/matugen_gen_colors.css"

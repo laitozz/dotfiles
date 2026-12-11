@@ -13,7 +13,7 @@ by Stephan Raabe (2023)
 /* -----------------------------------------------------
  * Import Pywal colors
  * ----------------------------------------------------- */
-@import '../../.cache/wal/colors-wlogout.css';
+@import './matugen_gen_colors.css';
 
 /* -----------------------------------------------------
  * General
@@ -38,7 +38,7 @@ button {
 	background-repeat: no-repeat;
 	background-position: center;
 	background-size: 20%;
-	background-color: alpha(@color2, 0.3);
+	background-color: alpha(@primary_container, 0.3);
 	animation: gradient_f 20s ease-in infinite;
 	border-radius: 80px; /* Increased border radius for a more rounded look */
 	border:0px;
@@ -53,12 +53,12 @@ button:focus {
 }
 
 button:hover {
-	background-color: @color3;
+	background-color: @secondary_container;
 	opacity: 0.8;
 	background-size: 30%;
 	margin: 30px;
 	border-radius: 80px;
-	box-shadow: 0 0 50px @color7;
+	box-shadow: 0 0 50px @on_secondary_container;
 }
 
 /* Adjust the size of the icon or content inside the button */
