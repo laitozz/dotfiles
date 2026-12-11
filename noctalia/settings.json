@@ -42,7 +42,7 @@
     "bar": {
         "autoHideDelay": 500,
         "autoShowDelay": 150,
-        "backgroundOpacity": 0.2,
+        "backgroundOpacity": 0.85,
         "barType": "simple",
         "capsuleColorKey": "none",
         "capsuleOpacity": 1,
