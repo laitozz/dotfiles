@@ -2,24 +2,22 @@
 order = [ "default" ]
 
     [bar.default]
-    background_opacity = 0.7999999821186066
+    background_opacity = 0.4999999888241291
     capsule = true
     capsule_fill = "secondary_container"
     capsule_foreground = "primary"
     capsule_opacity = 0.4499999899417162
     capsule_thickness = 0.699999988079071
     center = [ "spacer_3", "workspaces", "spacer_4" ]
-    contact_shadow = true
     enabled = true
     end = [ "media", "group:g2", "volume", "battery", "spacer_5" ]
-    margin_edge = 4
+    margin_edge = 0
     margin_ends = "0%"
     radius_bottom_left = 20
     radius_bottom_right = 20
     radius_top_left = 0
     radius_top_right = 0
     start = [ "spacer_2", "group:g1", "group:g3", "tray" ]
-    thickness = 30
     widget_spacing = 5
 
         [[bar.default.capsule_group]]
