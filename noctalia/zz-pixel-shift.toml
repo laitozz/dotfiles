@@ -1,0 +1,6 @@
+# Written by the Pixel Shift plugin (mgeldi/pixel-shift) while vertical shift is on.
+# It moves the bar content by a pixel or two; the plugin removes this file when
+# vertical shift is turned off. Safe to delete.
+[bar."default"]
+margin_edge = 4
+thickness = 30

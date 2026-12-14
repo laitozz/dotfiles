@@ -6,7 +6,7 @@
 hl.on("hyprland.start", function()
     hl.exec_cmd("wal -R -s &")
     hl.exec_cmd("awww-daemon &")
-    hl.exec_cmd("noctalia-shell")
+    hl.exec_cmd("noctalia")
     hl.exec_cmd("emacs --daemon")
     hl.exec_cmd("hyprsunset")
     hl.exec_cmd("wl-paste --type text  --watch cliphist store")

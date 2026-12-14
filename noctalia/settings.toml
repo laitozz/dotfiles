@@ -2,22 +2,24 @@
 order = [ "default" ]
 
     [bar.default]
-    background_opacity = 0.8
+    background_opacity = 0.7999999821186066
     capsule = true
     capsule_fill = "secondary_container"
     capsule_foreground = "primary"
-    capsule_opacity = 0.54
-    capsule_thickness = 0.7
-    center = [ "workspaces" ]
+    capsule_opacity = 0.4499999899417162
+    capsule_thickness = 0.699999988079071
+    center = [ "spacer_3", "workspaces", "spacer_4" ]
     contact_shadow = true
     enabled = true
-    end = [ "media", "battery", "volume", "network" ]
+    end = [ "media", "group:g2", "volume", "battery", "spacer_5" ]
+    margin_edge = 4
     margin_ends = "0%"
     radius_bottom_left = 20
     radius_bottom_right = 20
     radius_top_left = 0
     radius_top_right = 0
-    start = [ "launcher", "group:g2" ]
+    start = [ "spacer_2", "group:g1", "group:g3", "tray" ]
+    thickness = 30
     widget_spacing = 5
 
         [[bar.default.capsule_group]]
@@ -25,10 +27,35 @@ order = [ "default" ]
         accordion_direction = "end"
         border_width = 1.0
         enabled = true
-        fill = "on_secondary"
-        id = "g2"
+        fill = "secondary_container"
+        foreground = "primary"
+        id = "g1"
         members = [ "date", "clock" ]
-        opacity = 1.0
+        opacity = 0.44999998807907104
+        padding = 6.0
+
+        [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = false
+        fill = "secondary_container"
+        foreground = "primary"
+        id = "g3"
+        members = [ "cpu", "temp" ]
+        opacity = 0.5399999618530273
+        padding = 6.0
+
+        [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "secondary_container"
+        foreground = "primary"
+        id = "g2"
+        members = [ "bluetooth", "network" ]
+        opacity = 0.44999998807907104
         padding = 6.0
 
 [desktop_widgets]
@@ -76,6 +103,12 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
         show_unlock_hint = true
         show_weather = true
 
+[plugin_settings."mgeldi/pixel-shift"]
+max_shift = 32
+
+[plugins]
+enabled = [ "mgeldi/pixel-shift" ]
+
 [theme]
 builtin = "Catppuccin"
 pure_black_dark = true
@@ -90,8 +123,42 @@ terminal_colors = "standard"
 [wallpaper]
 enabled = false
 
+[widget.bluetooth]
+peek = true
+show_label = true
+
 [widget.clipboard]
 enabled = false
 
-[widget.launcher]
-enabled = false
+[widget.cpu]
+visualization = "graph"
+
+[widget.media]
+art_size = 21
+hide_when_idle = true
+hide_when_no_media = true
+
+[widget.network]
+vpn_status = "both"
+
+[widget.spacer_2]
+capsule = false
+type = "mgeldi/pixel-shift:spacer"
+
+[widget.spacer_3]
+capsule = false
+type = "mgeldi/pixel-shift:spacer"
+
+[widget.spacer_4]
+capsule = false
+type = "mgeldi/pixel-shift:spacer"
+
+[widget.spacer_5]
+capsule = false
+type = "mgeldi/pixel-shift:spacer"
+
+[widget.temp]
+stat = "disk_used_pct"
+
+[widget.tray]
+peek = true
