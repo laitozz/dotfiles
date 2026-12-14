@@ -3,7 +3,7 @@ hl.workspace_rule({
 	default = true,
 })
 
-for _,i in pairs({ 2, 6, 10 }) do
+for _,i in pairs(G.scrolling_workspaces) do
 	hl.workspace_rule({
 		workspace = tostring(i),
 		layout = "scrolling",
@@ -31,3 +31,12 @@ hl.window_rule({ match = { float = false, workspace = "w[tv1]s[false]" }, border
 hl.window_rule({ match = { float = false, workspace = "w[tv1]s[false]" }, rounding = 0 })
 hl.window_rule({ match = { float = false, workspace = "f[1]s[false]" }, border_size = 0 })
 hl.window_rule({ match = { float = false, workspace = "f[1]s[false]" }, rounding = 0 })
+-- No gaps and borders for scrolling
+for _,i in pairs(G.scrolling_workspaces) do
+	hl.workspace_rule({
+		workspace = tostring(i),
+		no_border = true,
+		gaps_out = 0,
+		gaps_in = 3,
+	})
+end

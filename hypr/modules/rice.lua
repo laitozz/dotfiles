@@ -28,7 +28,7 @@ hl.config ({
         dim_strength = 0.2,
         shadow = {
             enabled = true,
-            range = 200,
+            range = 100,
             render_power = 4,
 			scale = 0.9,
             color = G.lib.update_alpha(G.colors.primary, "20"),
@@ -41,12 +41,12 @@ hl.config ({
         blur = {
             enabled = true,
             size = 4,
-            passes = 3,
+            passes = 2,
             new_optimizations = true,
             ignore_opacity = true,
             noise = 0,
             brightness = 1.0,
-            -- vibrancy = 0.1696
+            -- vibrancy = 0.1696,
             vibrancy = 0.3,
             vibrancy_darkness = 0,
         },

@@ -16,6 +16,8 @@ G.menu_rofi = "rofi -show drun"
 G.menu_tofi = "kitty -e \"$(tofi-run)\""
 G.menu = G.menu_rofi
 
+G.scrolling_workspaces = { 2, 6, 10 }
+
 -- Move utils to global scope
 G.lib = {}
 for k,v in pairs(require('modules.lib.utils')) do
