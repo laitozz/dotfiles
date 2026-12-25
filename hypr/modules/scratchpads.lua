@@ -30,7 +30,7 @@ end
 
 -- Binds for scratchpads
 hl.bind(G.mainMod .. " + S", hl.dsp.submap("scratchpads"))
-hl.define_submap("scratchpads", function()
+hl.define_submap("scratchpads", "reset", function()
 	for name, pad in pairs(scratchpads) do
 		hl.bind(G.mainMod .. " + " .. pad.key, hl.dsp.workspace.toggle_special(name))
 	end

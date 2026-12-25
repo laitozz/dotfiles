@@ -40,7 +40,7 @@ hl.bind("CTRL + SHIFT + 9", hl.dsp.exec_cmd("hyprctl switchxkblayout keyd-virtua
 
 -- Scripts
 hl.bind(G.mainMod .. " + U", hl.dsp.submap("scripts"))
-hl.define_submap("scripts", function()
+hl.define_submap("scripts", "reset", function()
 	hl.bind(G.mainMod .. " + D", hl.dsp.exec_cmd("~/dotfiles/scripts/wl-define.py"))
 	hl.bind(G.mainMod .. " + K", hl.dsp.exec_cmd("~/dotfiles/scripts/hyprkeys.py html --open"))
 	hl.bind(G.mainMod .. " + Space", hl.dsp.exec_cmd("ls ~/dotfiles/scripts | rofi -dmenu"))
@@ -50,7 +50,7 @@ end)
 
 -- Tiling
 hl.bind(G.mainMod .. " + T", hl.dsp.submap("tiling"))
-hl.define_submap("tiling", function()
+hl.define_submap("tiling", "reset", function()
 	hl.bind(G.mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 	hl.bind(G.mainMod .. " + P", hl.dsp.window.pseudo())
 	hl.bind(G.mainMod .. " + S", hl.dsp.layout("togglesplit"))
