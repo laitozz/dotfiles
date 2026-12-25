@@ -16,18 +16,10 @@ hl.monitor({
 	scale = scale,
 })
 
-hl.monitor({
-	output = "",
-	mode = "1920x1080",
-	position = "auto",
-	scale = 1,
-	mirror = "DP-1"
-})
-
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Devices/
-hl.device({
-    name = "epic-mouse-v1",
-    sensitivity = -0.5,
+hl.device({ -- Vivobook laptop touchpad
+	name = "ascp1200:00-093a:3016-touchpad",
+	sensitivity = 1.00,
 })
 
 ---------------
