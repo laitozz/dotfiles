@@ -14,7 +14,8 @@ G.emacs = "emacsclient -c"
 G.menu_wofi = "wofi --show drun"
 G.menu_rofi = "rofi -show drun"
 G.menu_tofi = "kitty -e \"$(tofi-run)\""
-G.menu = G.menu_rofi
+G.menu_noctalia = "noctalia msg panel-toggle launcher"
+G.menu = G.menu_noctalia
 
 G.scrolling_workspaces = { 2, 6, 10 }
 
